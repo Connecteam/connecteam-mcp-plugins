@@ -1,0 +1,7 @@
+# Changes to the files that decide where the plugin connects need a named reviewer.
+* @Asafniv
+/mcp.json @Asafniv
+/.mcp.json @Asafniv
+/.cursor-plugin/plugin.json @Asafniv
+/.grok-plugin/plugin.json @Asafniv
+/.github/CODEOWNERS @Asafniv
